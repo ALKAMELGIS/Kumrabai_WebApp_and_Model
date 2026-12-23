@@ -6,6 +6,10 @@ Run
   python model.py          runs model and tests     (results.json, rasters/)
   python figures.py        draws the paper figures  (figures/)
 
+Web application
+  python export_web.py ..    packs the score grids (data.js, basemap.jpg)
+  python export_sheet.py ..  draws the contour and channel lines (sheet.js, needs internet and contourpy)
+
 Files
   config.py                all settings: boundary, score limits, judgements, survey share, test ranges
   results.json             every number used in the paper

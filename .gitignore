@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.hgt
+inputs.npz
+outputs.npz
+web_ref.npz
+model/figures/

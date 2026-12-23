@@ -676,5 +676,250 @@
    "lst": 0.9193999767303467,
    "dep": 0.027
   }
+ },
+ "suitability": {
+  "limits": [
+   4.1493,
+   4.5438
+  ],
+  "ha": {
+   "high": [
+    1842.5,
+    0.3683
+   ],
+   "moderate": [
+    1481.2,
+    0.2961
+   ],
+   "marginal": [
+    1062.7,
+    0.2124
+   ],
+   "not suitable": [
+    616.1,
+    0.1232
+   ]
+  }
+ },
+ "sites": {
+  "side_m": 990,
+  "ha": 98.0,
+  "windows": 41435,
+  "whole_area": {
+   "mean_score": 3.8749,
+   "usable": 0.8768,
+   "high": 0.3683
+  },
+  "candidates": [
+   {
+    "name": "A",
+    "lat": 8.5559,
+    "lon": -12.06,
+    "row": 198,
+    "col": 344,
+    "score": 4.7626,
+    "usable": 0.9991,
+    "high": 0.9486,
+    "robust": 0.5436,
+    "first": 0.856,
+    "best10": 1.0,
+    "near_overall_best": 0.806,
+    "rank_range": [
+     1,
+     1,
+     2
+    ],
+    "slope": 0.2484000027179718,
+    "lst": -0.5964000225067139,
+    "channel_m": 108,
+    "trees": 0.0009,
+    "scores": {
+     "depression": 5.0,
+     "slope": 4.989,
+     "lst": 4.5657,
+     "drainage": 4.9293,
+     "landcover": 4.9963,
+     "elevation": 3.3967,
+     "ndvi": 3.326,
+     "aspect": 4.9706
+    }
+   },
+   {
+    "name": "B",
+    "lat": 8.5569,
+    "lon": -12.0829,
+    "row": 195,
+    "col": 260,
+    "score": 4.7287,
+    "usable": 0.9963,
+    "high": 0.91,
+    "robust": 0.3462,
+    "first": 0.01,
+    "best10": 1.0,
+    "near_overall_best": 0.01,
+    "rank_range": [
+     2,
+     3,
+     4
+    ],
+    "slope": 0.29030001163482666,
+    "lst": -0.31450000405311584,
+    "channel_m": 170,
+    "trees": 0.0037,
+    "scores": {
+     "depression": 5.0,
+     "slope": 4.9954,
+     "lst": 4.2213,
+     "drainage": 4.6951,
+     "landcover": 4.9853,
+     "elevation": 4.7282,
+     "ndvi": 3.1129,
+     "aspect": 4.9917
+    }
+   },
+   {
+    "name": "C",
+    "lat": 8.539,
+    "lon": -12.0822,
+    "row": 261,
+    "col": 263,
+    "score": 4.7236,
+    "usable": 0.9991,
+    "high": 0.7998,
+    "robust": 0.4123,
+    "first": 0.129,
+    "best10": 1.0,
+    "near_overall_best": 0.152,
+    "rank_range": [
+     1,
+     2,
+     3
+    ],
+    "slope": 0.3075999915599823,
+    "lst": -0.24779999256134033,
+    "channel_m": 162,
+    "trees": 0.0009,
+    "scores": {
+     "depression": 4.9743,
+     "slope": 4.9899,
+     "lst": 4.1653,
+     "drainage": 4.5886,
+     "landcover": 4.9963,
+     "elevation": 4.7851,
+     "ndvi": 3.5748,
+     "aspect": 4.9844
+    }
+   },
+   {
+    "name": "D",
+    "lat": 8.5597,
+    "lon": -12.0919,
+    "row": 185,
+    "col": 227,
+    "score": 4.644,
+    "usable": 1.0,
+    "high": 0.82,
+    "robust": 0.2847,
+    "first": 0.005,
+    "best10": 0.76,
+    "near_overall_best": 0.032,
+    "rank_range": [
+     3,
+     4,
+     5
+    ],
+    "slope": 0.2946000099182129,
+    "lst": 0.21879999339580536,
+    "channel_m": 170,
+    "trees": 0.0,
+    "scores": {
+     "depression": 4.9614,
+     "slope": 5.0,
+     "lst": 3.6419,
+     "drainage": 4.6832,
+     "landcover": 5.0,
+     "elevation": 4.9449,
+     "ndvi": 3.4913,
+     "aspect": 5.0
+    }
+   },
+   {
+    "name": "E",
+    "lat": 8.5301,
+    "lon": -12.0771,
+    "row": 294,
+    "col": 282,
+    "score": 4.5544,
+    "usable": 0.9916,
+    "high": 0.7372,
+    "robust": 0.2936,
+    "first": 0.0,
+    "best10": 0.735,
+    "near_overall_best": 0.0,
+    "rank_range": [
+     4,
+     5,
+     5
+    ],
+    "slope": 0.4903999865055084,
+    "lst": -0.43070000410079956,
+    "channel_m": 218,
+    "trees": 0.0084,
+    "scores": {
+     "depression": 5.0,
+     "slope": 4.9096,
+     "lst": 4.4129,
+     "drainage": 4.4958,
+     "landcover": 4.9664,
+     "elevation": 3.1473,
+     "ndvi": 3.7894,
+     "aspect": 4.8425
+    }
+   }
+  ],
+  "by_dem_first": {
+   "glo30": "A",
+   "srtm": "A",
+   "fabdem": "A"
+  },
+  "other_sizes": {
+   "50": {
+    "lat": 8.5515,
+    "lon": -12.0627,
+    "score": 4.8359,
+    "usable": 0.9983
+   },
+   "200": {
+    "lat": 8.5352,
+    "lon": -12.079,
+    "score": 4.6503,
+    "usable": 0.9982
+   },
+   "400": {
+    "lat": 8.5594,
+    "lon": -12.0864,
+    "score": 4.5111,
+    "usable": 0.9964
+   }
+  },
+  "one_change_first": {
+   "equal weights": "C",
+   "lst omitted": "D",
+   "without depression": "A",
+   "without slope": "A",
+   "without lst": "D",
+   "without drainage": "C",
+   "without landcover": "A",
+   "without elevation": "A",
+   "without ndvi": "A",
+   "without aspect": "A"
+  },
+  "weights_20": [
+   "A"
+  ],
+  "idw_site_A_first": {
+   "20": 0.375,
+   "200": 0.875
+  }
  }
 }

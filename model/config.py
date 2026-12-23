@@ -24,3 +24,9 @@ BREAKS = {
 }
 LANDCOVER = {10: 1, 90: 3}         # ESA WorldCover: trees, wetland; all other land scores 5
 EXCLUDED = (50, 80)                # built-up, permanent water
+
+# Site selection
+SITE_HA = 100                      # land the project needs; candidate sites are squares of about this area
+SITE_COUNT = 5                     # number of candidate sites that do not overlap
+MIN_INSIDE = 0.98                  # share of a candidate square that must lie inside the boundary
+UNUSABLE_DEPTH = 2.0               # m; deeper depressions cannot be used

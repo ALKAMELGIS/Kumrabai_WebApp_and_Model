@@ -17,7 +17,8 @@ Check the overlay yourself in ArcGIS Pro or QGIS (Raster Calculator)
   The result should equal suitability_index.tif to within 0.001.
 
 decision_class.tif: 3 robust priority, 2 conditional, 1 low priority
-survey_blocks.tif: block numbers as in Table 6, 0 = no block
+suitability_class.tif: 3 high, 2 moderate, 1 marginal, 0 not suitable
+candidate_sites.tif: 1 to 5 = sites A to E (Table 4), 0 = none
 
 Another site: replace kmz/boundary.kml, set EPSG in config.py, and change the tile names of the
 elevation and land cover files in fetch_data.py. Review the score limits and judgements for the crop.

@@ -1,8 +1,10 @@
 # Kumrabai land screener
 
-A GIS model and web application that rank farmland for field survey from open data, and show which places stay on top when data and weights change. Site: Kumrabai, Sierra Leone (5,003.3 ha). English and Arabic (`?lang=ar`).
+A farm project was proposed inside a 5,003.3 ha area at Kumrabai, Sierra Leone, with no field data. This GIS, remote sensing and AHP model rates the land, compares about 41,000 possible 98 ha sites and shows how often the best one wins when data and weights change. English and Arabic (`?lang=ar`).
 
-**This is a desk-based screening. It does not confirm that land is suitable.**
+Steps: AHP weights → suitability classes → site selection → 1000 combined runs.
+
+**This is a desk-based screening. It does not confirm that a site is suitable.**
 
 | Path | What it is |
 |---|---|

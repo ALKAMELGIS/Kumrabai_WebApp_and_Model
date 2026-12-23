@@ -44,6 +44,8 @@
       out.sort((a, b) => b.ha - a.ha); out.forEach((b, i) => { b.no = i + 1; }); return out;
     }
     lonlat(x, y) { const [a, b, c, d] = this.M.corners, u = x / this.M.w, v = y / this.M.h; return [0, 1].map(k => (a[k] * (1 - u) + b[k] * u) * (1 - v) + (c[k] * (1 - u) + d[k] * u) * v); }
+    /* longitude, latitude to grid position (inverse of lonlat) */
+    grid(lon, lat) { let x = this.M.w / 2, y = this.M.h / 2; for (let n = 0; n < 4; n++) { const p = this.lonlat(x, y), a = this.lonlat(x + 1, y), b = this.lonlat(x, y + 1), A = a[0] - p[0], B = b[0] - p[0], C = a[1] - p[1], D = b[1] - p[1], e = lon - p[0], f = lat - p[1], d = A * D - B * C; x += (e * D - B * f) / d; y += (A * f - e * C) / d; } return [x, y]; }
   }
   root.Screening = { unpack, Model, rng };
 })(typeof window !== 'undefined' ? window : globalThis);

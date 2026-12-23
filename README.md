@@ -13,6 +13,8 @@ A GIS model and web application that rank farmland for field survey from open da
 ## Live site
 https://alkamelgis.github.io/Kumrabai_WebApp_and_Model/
 
+Four designs are available on the *Layers* tab, or by link: `?design=glass`, `night`, `atlas` or `deck`. Backgrounds: `?basemap=sat`, `s2`, `topo` or `dark`.
+
 If the page is not there yet: open *Settings → Pages*, set *Source* to *GitHub Actions*, then run the workflow *Deploy site to GitHub Pages* from the *Actions* tab.
 
 ## Update the application after changing the model
@@ -22,4 +24,4 @@ python fetch_data.py && python model.py && python export_web.py ..
 ```
 
 ## Data and licences
-Contains modified Copernicus Sentinel data (2019–2025) and Landsat data from the U.S. Geological Survey. Copernicus DEM GLO-30: © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. ESA WorldCover 2021. SRTM. FABDEM V1-2 is CC BY-NC-SA 4.0, so files derived from it (`data.js`, some rasters) are for non-commercial use.
+Online background maps: Esri World Imagery and other Esri basemaps, under Esri's terms of use; they are not part of this repository. Contains modified Copernicus Sentinel data (2019–2025) and Landsat data from the U.S. Geological Survey. Copernicus DEM GLO-30: © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. ESA WorldCover 2021. SRTM. FABDEM V1-2 is CC BY-NC-SA 4.0, so files derived from it (`data.js`, some rasters) are for non-commercial use.

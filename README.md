@@ -22,6 +22,7 @@ If the page is not there yet: open *Settings → Pages*, set *Source* to *GitHub
 cd model
 python fetch_data.py && python model.py && python export_web.py ..
 ```
+Then change the `?v=` numbers of the three files in `index.html`, so that browsers do not reuse old copies.
 
 ## Data and licences
 Online background maps: Esri World Imagery and other Esri basemaps, under Esri's terms of use; they are not part of this repository. Contains modified Copernicus Sentinel data (2019–2025) and Landsat data from the U.S. Geological Survey. Copernicus DEM GLO-30: © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. ESA WorldCover 2021. SRTM. FABDEM V1-2 is CC BY-NC-SA 4.0, so files derived from it (`data.js`, some rasters) are for non-commercial use.
